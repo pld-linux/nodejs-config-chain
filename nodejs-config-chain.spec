@@ -2,7 +2,7 @@
 Summary:	Handle configuration once and for all
 Name:		nodejs-%{pkg}
 Version:	1.1.8
-Release:	1
+Release:	2
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://registry.npmjs.org/%{pkg}/-/%{pkg}-%{version}.tgz
