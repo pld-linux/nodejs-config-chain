@@ -1,12 +1,12 @@
 %define		pkg	config-chain
 Summary:	Handle configuration once and for all
 Name:		nodejs-%{pkg}
-Version:	1.1.8
-Release:	2
+Version:	1.1.13
+Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://registry.npmjs.org/%{pkg}/-/%{pkg}-%{version}.tgz
-# Source0-md5:	50c3b72ebdb0016efb25a7eee64f481e
+# Source0-md5:	c02fc7e01a07dc878754df2357a987d0
 URL:		http://github.com/dominictarr/config-chain
 BuildRequires:	rpmbuild(macros) >= 1.634
 Requires:	nodejs
